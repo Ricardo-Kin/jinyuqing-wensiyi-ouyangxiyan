@@ -1,22 +1,22 @@
-# 晨曦图书馆网站（小组作业）
+# Dawn Library Website (Group Project)
 
-**小组成员：JINYUQING、WENSIYI、OUYANGXIYAN**
+**Group members: JINYUQING, WENSIYI, OUYANGXIYAN**
 
-## 项目说明
-本项目为「网站实施」课程小组作业，使用 HTML5 + CSS 实现一个图书馆主题静态网站。
+## Project Description
+This project is a group assignment for the "Website Implementation" course. It uses HTML5 + CSS to build a static library-themed website.
 
-## 页面结构
-- `index.html` —— 首页：本馆简介、馆内特色区域卡片
-- `services.html` —— 馆藏与服务：馆藏分类表格、服务列表、借阅规则
-- `contact.html` —— 联系我们：联系方式、在线留言表单
-- `css/style.css` —— 单独样式表（含响应式媒体查询）
-- `images/` —— 页面配图（已压缩为小尺寸）
+## Page Structure
+- `index.html` — Home: introduction and featured area cards
+- `services.html` — Collection & Services: collection category table, service list, borrowing rules
+- `contact.html` — Contact Us: contact information and online message form
+- `css/style.css` — Separate stylesheet (with responsive media queries)
+- `images/` — Page illustrations (compressed to small size)
 
-## 作业要求对照
-- 3 个页面，语义标签（header / nav / main / section / article / footer）
-- 包含表格、列表、按钮、表单，每页都有图片
-- 独立 CSS 样式表，响应式设计（768px / 480px 媒体查询）
-- 图片均有 alt 替代文本，标题层级 H1 → H2 → H3，导航标签清晰
+## Assignment Requirements Checked
+- 3 pages with semantic tags (header / nav / main / section / article / footer)
+- Includes a table, lists, buttons and a form; every page has an image
+- Separate CSS stylesheet, responsive design (768px / 480px media queries)
+- Every image has an alt text; heading levels H1 → H2 → H3; clear navigation labels
 
-## 本地运行
-直接用浏览器打开 `index.html` 即可预览。
+## Run Locally
+Open `index.html` directly in a browser to preview.
