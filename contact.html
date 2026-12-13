@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>晨曦图书馆 · 联系我们</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 页眉与导航 -->
+  <header class="site-header">
+    <div class="nav-container">
+      <p class="site-logo">晨曦<span>图书馆</span></p>
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="services.html">馆藏与服务</a></li>
+          <li><a href="contact.html" class="active">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section aria-labelledby="contact-title">
+      <h1 class="section-title" id="contact-title">联系我们</h1>
+      <p>如果有找书、借阅、活动报名方面的问题，可以通过电话、邮箱联系我们，也可以在下方留言，馆员会尽快回复。</p>
+    </section>
+
+    <div class="two-col" style="margin-top:30px;">
+
+      <!-- 联系信息 -->
+      <section aria-labelledby="info-title">
+        <h2 id="info-title">联系方式</h2>
+        <img class="img-responsive" src="images/library-building.jpg" alt="图书馆外观，浅色建筑正面带有大门与台阶">
+        <ul class="plain-list" style="margin-top:16px;">
+          <li>地址：学府路 1 号 晨曦图书馆一楼大厅</li>
+          <li>电话：028-8888-8888（服务台）</li>
+          <li>邮箱：library@example.edu.cn</li>
+          <li>开放时间：周一至周日 8:30 — 21:30</li>
+        </ul>
+      </section>
+
+      <!-- 留言表单 -->
+      <section aria-labelledby="form-title">
+        <h2 id="form-title">在线留言</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="请输入你的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="请输入你的邮箱" required>
+          </div>
+          <div class="form-group">
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" placeholder="写下你想咨询的问题"></textarea>
+          </div>
+          <button class="btn" type="submit">提交留言</button>
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 晨曦图书馆 · 网站实施小组作业</p>
+    <p><a href="index.html" style="color:#f2c14e;">返回首页</a></p>
+  </footer>
+
+</body>
+</html>
